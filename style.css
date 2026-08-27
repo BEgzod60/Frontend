@@ -1,0 +1,609 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background: #09000b;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* BACKGROUND */
+
+.background {
+    position: fixed;
+    inset: 0;
+
+    background:
+        radial-gradient(circle at 20% 20%, #ff149355, transparent 30%),
+        radial-gradient(circle at 80% 30%, #ff004c55, transparent 30%),
+        radial-gradient(circle at 50% 80%, #9d00ff44, transparent 35%),
+        linear-gradient(135deg, #09000b, #21000e, #08000d);
+
+    z-index: -10;
+}
+
+
+/* START */
+
+.start-screen {
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(circle, #ff007755, transparent 40%),
+        #080008;
+
+    z-index: 1000;
+
+    transition: 1s ease;
+}
+
+.start-screen.hide {
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.2);
+}
+
+.start-card {
+    text-align: center;
+
+    width: 90%;
+    max-width: 600px;
+
+    padding: 60px 30px;
+
+    border-radius: 35px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(255, 105, 180, 0.5);
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 0 30px #ff149955,
+        inset 0 0 30px #ff149922;
+}
+
+.big-heart {
+    font-size: 90px;
+
+    animation:
+        heartbeat 1.2s infinite,
+        glow 2s infinite alternate;
+}
+
+.start-card h1 {
+    font-family: "Great Vibes", cursive;
+
+    font-size: clamp(60px, 10vw, 100px);
+
+    color: #fff;
+
+    text-shadow:
+        0 0 10px #ff1494,
+        0 0 30px #ff1494,
+        0 0 60px #ff004c;
+}
+
+.start-card p {
+    color: #ffcce7;
+    margin: 15px 0 30px;
+}
+
+
+/* BUTTON */
+
+.start-btn,
+.main-love-btn,
+.poem-btn {
+    border: none;
+
+    color: white;
+
+    padding: 15px 30px;
+
+    border-radius: 50px;
+
+    background: linear-gradient(
+        90deg,
+        #ff0066,
+        #ff1493,
+        #ff004c
+    );
+
+    box-shadow:
+        0 0 10px #ff1493,
+        0 0 30px #ff149388;
+
+    cursor: pointer;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.start-btn:hover,
+.main-love-btn:hover,
+.poem-btn:hover {
+    transform: scale(1.08);
+
+    box-shadow:
+        0 0 20px #ff1493,
+        0 0 50px #ff1493,
+        0 0 80px #ff004c;
+}
+
+.start-card small {
+    display: block;
+
+    margin-top: 25px;
+
+    color: #ff9bc8;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 80px;
+
+    padding: 70px 8%;
+}
+
+.hero-left {
+    max-width: 700px;
+
+    text-align: center;
+}
+
+.rose {
+    font-size: 80px;
+
+    animation: floating 4s ease-in-out infinite;
+}
+
+.hero h1 {
+    font-family: "Great Vibes", cursive;
+
+    font-size: clamp(70px, 10vw, 140px);
+
+    line-height: .9;
+
+    text-shadow:
+        0 0 15px #ff1493,
+        0 0 40px #ff1493;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: #ff3c91;
+}
+
+.hero p {
+    margin: 25px 0;
+
+    color: #ffc7df;
+
+    font-size: 18px;
+}
+
+.heart-line {
+    margin: 30px;
+
+    color: #ff4b9b;
+
+    letter-spacing: 10px;
+
+    text-shadow: 0 0 15px #ff1493;
+}
+
+
+/* GLASS HEART */
+
+.hero-right {
+    display: flex;
+    justify-content: center;
+}
+
+.glass-heart {
+    width: 280px;
+    height: 280px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 20, 147, .08);
+
+    border: 2px solid #ff1493;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    box-shadow:
+        0 0 20px #ff1493,
+        0 0 80px #ff149388;
+
+    animation: floating 5s ease-in-out infinite;
+}
+
+.glass-heart span {
+    font-size: 70px;
+
+    filter:
+        drop-shadow(0 0 15px #ff1493);
+}
+
+.glass-heart p {
+    text-align: center;
+
+    font-weight: 600;
+
+    color: white;
+}
+
+
+/* POEMS */
+
+.poems {
+    width: min(1200px, 92%);
+
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 70px;
+}
+
+.section-title span {
+    font-size: 50px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+
+    color: #ff75b5;
+
+    text-shadow:
+        0 0 15px #ff1493;
+}
+
+.section-title p {
+    margin-top: 10px;
+
+    color: #ffc9df;
+}
+
+
+/* POEM CARD */
+
+.poem-card {
+    position: relative;
+
+    margin: 35px 0;
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 0, 102, .12),
+            rgba(255, 255, 255, .04)
+        );
+
+    border: 1px solid #ff149366;
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 0 20px #ff149322;
+
+    overflow: hidden;
+
+    transition: .5s;
+}
+
+.poem-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 0 30px #ff149355,
+        0 0 80px #ff149322;
+}
+
+.number {
+    position: absolute;
+
+    right: 25px;
+    top: 20px;
+
+    color: #ff5da9;
+
+    font-size: 30px;
+
+    opacity: .7;
+}
+
+.poem-content {
+    max-width: 850px;
+
+    margin-bottom: 30px;
+}
+
+.poem-content h3 {
+    color: #ff71b5;
+
+    font-size: 24px;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 0 10px #ff1493;
+}
+
+.poem-content p {
+    color: #ffe1ee;
+
+    line-height: 2;
+
+    margin-bottom: 20px;
+}
+
+
+/* NO BUTTON */
+
+.no-btn {
+    position: absolute;
+
+    margin-left: 15px;
+
+    padding: 15px 30px;
+
+    border-radius: 50px;
+
+    background: transparent;
+
+    color: white;
+
+    border: 1px solid #ff6aaa;
+
+    cursor: pointer;
+
+    transition: .15s;
+
+    z-index: 10;
+}
+
+
+/* FINAL */
+
+.final-card {
+    margin: 100px 0;
+
+    padding: 70px 30px;
+
+    text-align: center;
+
+    border-radius: 40px;
+
+    background:
+        radial-gradient(
+            circle,
+            #ff149333,
+            transparent 60%
+        );
+
+    border: 1px solid #ff149366;
+
+    box-shadow:
+        0 0 50px #ff149333;
+}
+
+.final-heart {
+    font-size: 100px;
+
+    animation: heartbeat 1.3s infinite;
+
+    filter:
+        drop-shadow(0 0 20px #ff1493);
+}
+
+.final-card h2 {
+    font-family: "Great Vibes", cursive;
+
+    font-size: clamp(60px, 10vw, 110px);
+
+    color: white;
+
+    text-shadow:
+        0 0 15px #ff1493,
+        0 0 40px #ff1493;
+}
+
+.final-card p {
+    margin: 15px;
+
+    color: #ffd2e6;
+}
+
+.emoji-line {
+    font-size: 30px;
+
+    margin-top: 30px;
+}
+
+.final-message {
+    margin-top: 35px;
+
+    color: #ff75b5;
+
+    font-size: 20px;
+
+    text-shadow:
+        0 0 15px #ff1493;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 40px;
+
+    text-align: center;
+
+    color: #ff9ac7;
+
+    border-top: 1px solid #ff149333;
+}
+
+.music-icon {
+    font-size: 30px;
+
+    animation: pulse 1s infinite;
+}
+
+
+/* FLOATING HEARTS */
+
+.floating-heart {
+    position: fixed;
+
+    pointer-events: none;
+
+    animation:
+        floatUp linear forwards;
+
+    z-index: -1;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+@keyframes floating {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes glow {
+
+    from {
+        filter:
+            drop-shadow(0 0 10px #ff1493);
+    }
+
+    to {
+        filter:
+            drop-shadow(0 0 40px #ff1493);
+    }
+}
+
+@keyframes pulse {
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes floatUp {
+
+    from {
+        transform:
+            translateY(100vh)
+            rotate(0deg);
+
+        opacity: 1;
+    }
+
+    to {
+        transform:
+            translateY(-120px)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .hero {
+        flex-direction: column;
+
+        padding-top: 100px;
+
+        gap: 50px;
+    }
+
+    .hero-right {
+        order: -1;
+    }
+
+    .glass-heart {
+        width: 220px;
+        height: 220px;
+    }
+
+    .poem-card {
+        padding: 25px 20px;
+    }
+
+    .poem-content p {
+        line-height: 1.8;
+
+        font-size: 14px;
+    }
+
+    .no-btn {
+        position: relative;
+
+        margin: 15px 0 0 10px;
+    }
+
+}

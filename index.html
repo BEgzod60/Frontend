@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sen Mening Baxtimsan ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- MUSIC -->
+    <audio id="music" loop>
+        <source src="music/love.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- BACKGROUND -->
+    <div class="background"></div>
+
+    <!-- FLOATING HEARTS -->
+    <div id="hearts"></div>
+
+
+    <!-- START SCREEN -->
+    <section class="start-screen" id="startScreen">
+
+        <div class="start-card">
+
+            <div class="big-heart">
+                ❤️
+            </div>
+
+            <h1>
+                Seni Sevaman
+            </h1>
+
+            <p>
+                Bu sahifa faqat sen uchun yaratilgan... 💗
+            </p>
+
+            <button class="start-btn" onclick="startLove()">
+                ❤️ Boshlash 💐
+            </button>
+
+            <small>
+                Bosganingda kichkina sir boshlanadi...
+            </small>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainContent">
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-left">
+
+                <div class="rose">🌹</div>
+
+                <h1>
+                    Seni
+                    <span>Sevaman</span>
+                </h1>
+
+                <p>
+                    Bu sayt faqat va faqat senga bag‘ishlangan... 💞
+                </p>
+
+                <div class="heart-line">
+                    ❤️ ───── 💗 ───── ❤️
+                </div>
+
+                <button class="main-love-btn" onclick="showPoems()">
+                    💐 Bu yerga bos 💐
+                </button>
+
+            </div>
+
+
+            <div class="hero-right">
+
+                <div class="glass-heart">
+                    <span>❤️</span>
+                    <p>
+                        You are<br>
+                        my<br>
+                        everything
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- POEMS -->
+        <section class="poems" id="poems">
+
+            <div class="section-title">
+
+                <span>💗</span>
+
+                <h2>
+                    Senga atalgan she'rlarim
+                </h2>
+
+                <p>
+                    Yuragimdan chiqqan so'zlar...
+                </p>
+
+            </div>
+
+
+
+            <!-- POEM 1 -->
+            <article class="poem-card">
+
+                <div class="number">
+                    01
+                </div>
+
+                <div class="poem-content">
+
+                    <h3>
+                        💗 Sen bo‘lsang yonimda
+                    </h3>
+
+                    <p>
+                        Sen boʻlsang yonimda - baxt chaqnaydi yuzimdan,<br>
+                        Sen bolsang yonimda - nur sochilar kozimdan.<br>
+                        Sen bolsang yonimda - bololmasman ozimda,<br>
+                        Sen bolsang yonimda - rohatlanarman otkazkan har onimdan.
+                    </p>
+
+                    <p>
+                        Gar bolmasang yonimda - yuragim hotirjam boʻlmas,<br>
+                        Gar boʻlmasang yonimda - senga bolgan umidlarim soʻlmas.<br>
+                        Gar boʻlmasang yonimda - koʻzlarim hec nima koʻrmas,<br>
+                        Gar bolmasang yonimda - senga boʻlgan umidlarim va hotiralarim hech qachon oʻlmas!
+                    </p>
+
+                </div>
+
+                <button class="poem-btn" onclick="openPoem(this)">
+                    💐 Bu yerga bos
+                </button>
+
+                <button class="no-btn">
+                    Yo‘q 😏
+                </button>
+
+            </article>
+
+
+
+            <!-- POEM 2 -->
+            <article class="poem-card">
+
+                <div class="number">
+                    02
+                </div>
+
+                <div class="poem-content">
+
+                    <h3>
+                        🌹 Sevgim — yuragim
+                    </h3>
+
+                    <p>
+                        Sevgim — yuragim, baxtim ham o'zing,<br>
+                        Orzuyim ham, eng chiroyli taxtim ham o'zing.<br>
+                        Bugunim, ertam va umrim ham o'zing,<br>
+                        Bamisoli oy kabi charaqlar ko'zing.
+                    </p>
+
+                    <p>
+                        Shirali va yoqimlidir, shirin bu so'zing,<br>
+                        Quyosh ham havas qilgan bu nurli yuzing. ☀️
+                    </p>
+
+                </div>
+
+                <button class="poem-btn" onclick="openPoem(this)">
+                    💐 Bu yerga bos
+                </button>
+
+                <button class="no-btn">
+                    Yo‘q 😏
+                </button>
+
+            </article>
+
+
+
+            <!-- POEM 3 -->
+            <article class="poem-card">
+
+                <div class="number">
+                    03
+                </div>
+
+                <div class="poem-content">
+
+                    <h3>
+                        ✨ Ko‘zlaringda yulduz
+                    </h3>
+
+                    <p>
+                        Ko'zlaringda yulduzlarning nuri bor,<br>
+                        Kulging bilan ochiladi bu gozal bahor.<br>
+                        Qalbim seni deb urar, tinmay har nafas,<br>
+                        Ozinga bir chiroylikkina sotib ol qafas,<br>
+                        Yuragimni shu qafasga solib qoy bir pas ❤️
+                    </p>
+
+                </div>
+
+                <button class="poem-btn" onclick="openPoem(this)">
+                    💐 Bu yerga bos
+                </button>
+
+                <button class="no-btn">
+                    Yo‘q 😏
+                </button>
+
+            </article>
+
+
+
+            <!-- POEM 4 -->
+            <article class="poem-card">
+
+                <div class="number">
+                    04
+                </div>
+
+                <div class="poem-content">
+
+                    <h3>
+                        💞 Ko‘zim tushsa...
+                    </h3>
+
+                    <p>
+                        Ko'zim tushsa bir lahza jamolingga,<br>
+                        Bahor kirar ilitib qalbim bog'iga.<br>
+                        Bir tabassuming ming dardga boladi marham,<br>
+                        Nur yog'ilar umrimning yolariga har dam.
+                    </p>
+
+                    <p>
+                        Sening isming yuragimda gozal qo'shiqdir,<br>
+                        Har kipriklaringa butun dunyo oshiqdir.<br>
+                        Sen bor joyda baxt ham kulib qaraydi,<br>
+                        Daraxtlarda bulbullar tinmay sayraydi.
+                    </p>
+
+                </div>
+
+                <button class="poem-btn" onclick="openPoem(this)">
+                    💐 Bu yerga bos
+                </button>
+
+                <button class="no-btn">
+                    Yo‘q 😏
+                </button>
+
+            </article>
+
+
+
+            <!-- POEM 5 -->
+            <article class="poem-card">
+
+                <div class="number">
+                    05
+                </div>
+
+                <div class="poem-content">
+
+                    <h3>
+                        💍 Bir kun...
+                    </h3>
+
+                    <p>
+                        Bir kun uzoqlarga ketib qolsang gar,<br>
+                        Yuragimga darhol sog'inchlar toʻlar.<br>
+                        Chiroyli uzuk yasattiray, topayin zargar,<br>
+                        Shu uzukni qolingga taqmasam agar,<br>
+                        Bu sevgi olamida, bo'layin firibgar 💞
+                    </p>
+
+                    <p>
+                        Uzuklar qarab hijolat bolar sening chiroyingga,<br>
+                        Nasb qilsa zor kelin bolarsan oyimga.<br>
+                        Rahmat derman eshiging tagidan oqqan soyimga,<br>
+                        Shildirab oqib kelganman sening poyinga.
+                    </p>
+
+                </div>
+
+                <button class="poem-btn" onclick="openPoem(this)">
+                    💐 Bu yerga bos
+                </button>
+
+                <button class="no-btn">
+                    Yo‘q 😏
+                </button>
+
+            </article>
+
+
+
+            <!-- FINAL POEM -->
+            <article class="final-card">
+
+                <div class="final-heart">
+                    ❤️
+                </div>
+
+                <h2>
+                    Seni Juda Sevaman!
+                </h2>
+
+                <p>
+                    Senu sevarman gozalim hayotim ozim,
+                </p>
+
+                <p>
+                    Senga aytmoqchi bolganlarim anashu sozim 😚💞
+                </p>
+
+                <div class="emoji-line">
+                    💞 💝 🌹 🧜‍♂️ ☀️ 🍒 🍑 💅 😁
+                </div>
+
+                <div class="final-message">
+                    Sen bor joyda — men ham boraman... ❤️
+                </div>
+
+            </article>
+
+        </section>
+
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <div class="music-icon">
+                🎵
+            </div>
+
+            <p>
+                Made with ❤️ for my love
+            </p>
+
+            <div>
+                ✨ ❤️ ✨
+            </div>
+
+        </footer>
+
+    </main>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
